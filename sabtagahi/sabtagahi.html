@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ثبت آگهی شغلی</title>
+  <link rel="stylesheet" href="sabtagahi.css"> 
+</head>
+
+<body dir="rtl">
+
+  <div class="form-container">
+    <h1>فرم ثبت آگهی شغلی</h1>
+    
+    <form action="sabtagahi_process.php" method="POST">
+      <div class="form-section">
+        <label for="title">موقعیت شغلی:</label>
+        <input type="text" id="title" name="title" required placeholder="مثلاً: برنامه‌نویس Front-End">
+      </div>
+
+      <div class="form-section">
+        <label for="company">نام شرکت:</label>
+        <input type="text" id="company" name="company" required placeholder="مثلاً: شرکت فناوران پارس">
+      </div>
+
+      <div class="form-section">
+        <label for="salary">حقوق:</label>
+        <input type="number" id="salary" name="salary" placeholder="مثلاً: 20000000">
+      </div>
+
+      <div class="form-section">
+        <label for="benefits">مزایا:</label>
+        <textarea id="benefits" name="benefits" rows="3" placeholder="مثلاً: بیمه، پاداش، امکان دورکاری"></textarea>
+      </div>
+
+      <div class="form-section">
+        <label for="skills">مهارت‌ های مورد نیاز:</label>
+        <textarea id="skills" name="skills" rows="4" placeholder="مثلاً: React, Git, REST API"></textarea>
+      </div>
+
+      <div class="form-section">
+        <button type="submit" class="submit-btn">ثبت آگهی</button>
+      </div>
+
+    </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+@font-face {
+    font-family: 'MyFont';
+    src: url('../font/msuighur.ttf') format('truetype');
+}
+
+*,
+*:before,
+*:after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'MyFont', Tahoma, sans-serif;
+    background: rgb(53, 39, 99);
+    color: #333;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #3498db;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-family: 'MyFont';
+    font-size: x-large;
+}
+
+th {
+    background: linear-gradient(to bottom, rgb(52 152 219 / 17%), #e6f3ff);
+    color: #2c3e50;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f8fbff;
+    transition: background 0.3s ease;
+}
+
+.job-title {
+    font-weight: bold;
+    color: #2c3e50;
+    font-family: 'MyFont';
+    font-size: 28px;
+}
+
+.status {
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 70px;
+    font-family: 'MyFont';
+    font-size: x-large;
+}
+
+.status-pending  { background: #fff3cd; color: #856404; }
+.status-reviewed { background: #d1ecf1; color: #0c5460; }
+.status-accepted { background: #d4edda; color: #155724; }
+.status-rejected { background: #f8d7da; color: #721c24; }
+
+.download-btn {
+    background: #27ae60;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+    background: #219a52;
+    transform: translateY(-2px);
+}
+
+.no-resume {
+    color: #95a5a6;
+    font-style: italic;
+}
+
+.no-apps {
+    text-align: center;
+    padding: 60px 20px;
+    color: #7f8c8d;
+    font-size: 20px;
+}
+
+.no-apps p {
+    margin-bottom: 20px;
+}
+
+.browse-link {
+    display: inline-block;
+    background: rgb(53, 39, 99);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s ease;
+}
+
+.browse-link:hover {
+    background: rgb(42, 31, 79);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+        padding-right: 40px;
+    }
+    
+    .container {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 26px;
+    }
+    
+    table, th, td, .status, .job-title{
+        font-size: 14px;
+    }
+    
+    th, td {
+        padding: 10px;
+    }
+    .download-btn {
+        padding: 0 0;
+    }
+
+}

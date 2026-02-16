@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فرم رزومه</title>
+  <link rel="stylesheet" href="resumefill.css">
+</head>
+<body dir="rtl">
+
+  <div class="form-container">
+    <h1>فرم اطلاعات رزومه</h1>
+    
+    <form action="save_resume.php" method="POST">
+      
+      <div class="form-section">
+        <label for="name">نام و نام خانوادگی:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-section">
+        <label for="birthdate">تاریخ تولد:</label>
+        <input type="date" id="birthdate" name="birthdate" required>
+      </div>
+
+      <div class="form-section">
+        <label for="email">ایمیل:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-section">
+        <label for="phone">شماره تماس:</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+
+      <div class="form-section">
+        <label for="address">آدرس:</label>
+        <input type="text" id="address" name="address" required>
+      </div>
+
+      <div class="form-section">
+        <label for="summary">خلاصه حرفه‌ای (درباره خودتان):</label>
+        <textarea id="summary" name="summary" rows="5"></textarea>
+      </div>
+
+      <div class="form-section">
+        <label>مهارت‌ها (حداکثر ۵ مورد):</label>
+        <input type="text" name="skill1" placeholder="مثلاً: HTML">
+        <input type="text" name="skill2" placeholder="مثلاً: JavaScript">
+        <input type="text" name="skill3" placeholder="مثلاً: PHP">
+        <input type="text" name="skill4" placeholder="مثلاً: MySQL">
+        <input type="text" name="skill5" placeholder="مثلاً: Git">
+      </div>
+
+      <div class="form-section">
+        <label>سوابق تحصیلی (حداکثر ۳ مورد):</label>
+        <input type="text" name="edu1" placeholder="مثلاً: کارشناسی مهندسی کامپیوتر - دانشگاه تهران - ۱۳۹۸">
+        <input type="text" name="edu2" placeholder="مثلاً: دیپلم ریاضی - دبیرستان علامه حلی - ۱۳۹۴">
+        <input type="text" name="edu3" placeholder="در صورت نیاز بنویسید">
+      </div>
+
+      <div class="form-section">
+        <label>سوابق شغلی (حداکثر ۳ مورد):</label>
+        <input type="text" name="job1" placeholder="مثلاً: برنامه‌نویس وب - شرکت نوین - ۱۴۰۰ تا ۱۴۰۳">
+        <input type="text" name="job2" placeholder="مثلاً: فریلنسر - پروژه‌های شخصی - ۱۳۹۸ تا ۱۴۰۰">
+        <input type="text" name="job3" placeholder="در صورت نیاز بنویسید">
+      </div>
+
+      <div class="form-section">
+        <label>دوره‌ها و گواهینامه‌ها:</label>
+        <input type="text" name="course1" placeholder="مثلاً: دوره کامل PHP - آکادمی سبزلرن">
+        <input type="text" name="course2" placeholder="مثلاً: گواهینامه Laravel - ۱۴۰۲">
+        <input type="text" name="course3" placeholder="در صورت نیاز بنویسید">
+      </div>
+
+      <div class="form-section">
+        <label>پروژه‌های مهم:</label>
+        <input type="text" name="project1" placeholder="مثلاً: سایت فروشگاهی با PHP و MySQL">
+        <input type="text" name="project2" placeholder="مثلاً: پنل مدیریت رزومه‌ساز">
+        <input type="text" name="project3" placeholder="در صورت نیاز بنویسید">
+      </div>
+
+      <div class="form-section">
+        <label>زبان‌های خارجی:</label>
+        <input type="text" name="lang1" placeholder="مثلاً: انگلیسی - متوسط">
+        <input type="text" name="lang2" placeholder="مثلاً: عربی - مبتدی">
+      </div>
+
+      <div class="form-section">
+        <label>افتخارات و جوایز:</label>
+        <input type="text" name="honor1" placeholder="مثلاً: رتبه برتر جشنواره خوارزمی ۱۳۹۷">
+        <input type="text" name="honor2" placeholder="در صورت نیاز بنویسید">
+      </div>
+
+      <div class="form-section">
+        <button type="submit" class="submit-btn">
+          ثبت اطلاعات رزومه
+        </button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,246 @@
+@font-face {
+    font-family: 'MyFont';
+    src: url('../font/msuighur.ttf') format('truetype');
+}
+
+body {
+    background-color: rgb(53, 39, 99);
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#header {
+    box-sizing: border-box;
+    width: 100%;
+    height: 60px;
+    background-color: rgb(53, 39, 99);
+    border: 2px solid rgb(67, 94, 107);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 2000;
+}
+
+.header-left,.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo {
+    width: 58px;
+    height: 56px;
+    overflow: hidden;
+    display: flex;
+    border-radius: 50%;
+}
+.logo img {
+    width: 100%;
+    height: 100%;
+}
+.dash {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dashbtn {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+#dashimg {
+    filter: invert(0.8);
+    width: 32px;
+    height: 32px;
+}
+.notif-wrapper,.profile-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+.bell,.arrow {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#bellimg,#arrdownimg {
+    filter: invert(0.8);
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+#profile {
+    filter: invert(0.8);
+    width: 36px;
+    height: 36px;
+    margin: 0;
+}
+#notificationBox,#profileBox {
+    display: none;
+    position: absolute;
+    top: 45px;
+    min-width: 200px;
+    background-color: rgb(136, 152, 161);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 7px;
+    z-index: 1000;
+    font-size: 22px;
+    font-family: 'MyFont', serif;
+}
+#notifToggle:checked ~ #header .notif-wrapper #notificationBox {
+    display: block;
+    left: 0;
+}
+#profileToggle:checked ~ #header .profile-wrapper #profileBox {
+    display: block;
+}
+.detail {
+    height: 30px;
+    border: none;
+    border-radius: 10%;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    background-color: rgb(53, 39, 99);
+    color: #ccc;
+    font-size: 20px;
+    font-family: 'MyFont', serif;
+    padding: 0 10px;
+}
+
+/* wrap: content + sidebar */
+#wrap {
+    box-sizing: border-box;
+    width: 100%;
+    position: fixed;
+    background-color: rgb(53, 39, 99);
+    border: 2px solid rgb(67, 94, 107);
+    display: flex;
+    bottom: 0;
+    top: 60px;
+    min-height: 100vh;
+    z-index: 1;
+}
+#content {
+    width: 96%;
+    min-height: 100vh;
+    top: 60px;
+    bottom: 0;
+    left: 0;
+    border: 1px solid rgb(67, 94, 107);
+}
+#contentFrame {
+    width: 100%;
+    min-height: 100vh;
+    border: none;
+    overflow: auto;
+    overflow-x: scroll;
+    z-index: 0;
+}
+#sidebar {
+    width: 4%;
+    height: 100%;
+    border: 2px solid rgb(67, 94, 107);
+    background-color: rgb(53, 39, 99);
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    top: 60px;
+    transition: width 0.5s;
+    justify-content: center;
+}
+
+/* responsive sidebar */
+@media (min-width: 355px) {
+    #sidebarToggle:checked ~ #wrap #sidebar {
+        width: 35%;
+    }
+
+    #sidebar ul li img {
+        filter: invert(0.8);
+        width: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    #sidebarToggle:checked ~ #wrap #sidebar {
+        width: 55%;
+    }
+    #sidebar {
+        width: 30px;
+    }
+    #content {
+        width: 100%;
+    }
+}
+
+/* sidebar's features */
+ul {
+    padding: 0 10%;
+    list-style: none;
+}
+ul li {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ul li p {
+    font-size: 25px;
+    font-family: 'MyFont', serif;
+    font: bold;
+    color: white;
+    white-space: nowrap;
+}
+#sidebar ul li p {
+    display: none;
+}
+#sidebarToggle:checked ~ #wrap #sidebar ul li p {
+    display: block;
+    margin-right: 10px;
+}
+#sidebarToggle:checked ~ #wrap #sidebar ul li {
+    justify-content: flex-start;
+}
+.btn {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+#sidebar ul li:hover {
+    background-color: rgb(142, 149, 153);
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+#sidebar ul li:hover p {
+    color: #000;
+    transition: color 0.3s ease;
+}
+a {
+    display: inline-flex;
+    text-decoration: none;
+}

@@ -1,0 +1,210 @@
+@font-face {
+    font-family: 'MyFont';
+    src: url('../font/msuighur.ttf') format('truetype');
+}
+
+*,
+*:before,
+*:after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'MyFont', Tahoma, sans-serif;
+    background: rgb(53, 39, 99);
+    color: #333;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #3498db;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.job-section {
+    margin-bottom: 40px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+.job-title {
+    font-size: 30px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-family: 'MyFont';
+    font-size: x-large;
+}
+
+th {
+    background: #f0f8ff;
+    color: #2c3e50;
+}
+
+.download-btn {
+    background: #27ae60;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: 'MyFont';
+    font-size: x-large;
+    transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+    background: #219a52;
+}
+
+.no-apps, .no-content {
+    color: #7f8c8d;
+    font-style: italic;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px 0;
+}
+
+.no-resume {
+    color: #95a5a6;
+    font-style: italic;
+}
+
+.status-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.status-form select {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'MyFont';
+    font-size: x-large;
+    min-width: 140px;
+}
+
+.status-form button {
+    background: rgb(53, 39, 99);
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    font-family: 'MyFont';
+    font-size: x-large;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.status-form button:hover {
+    background: rgb(42, 31, 79);
+}
+
+.success-msg {
+    background: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 18px;
+    border: 1px solid #c3e6cb;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+        padding-right: 35px; 
+    }
+    .container {
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .job-section {
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+    }
+
+    .job-title {
+        font-size: 20px;
+    }
+
+    table {
+        font-size: 14px;
+        min-width: 600px; 
+    }
+
+    th, td {
+        padding: 10px 8px;
+        font-size: 16px;
+    }
+
+    .download-btn {
+        padding: 8px 12px;
+        font-size: 13px;
+        display: block;
+        text-align: center;
+    }
+
+    .status-form {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .status-form select,
+    .status-form button {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .status-form button {
+        padding: 10px;
+    }
+
+    .no-apps, .no-content {
+        font-size: 16px;
+        padding: 40px 0;
+    }
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
